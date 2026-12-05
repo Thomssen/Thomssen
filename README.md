@@ -25,7 +25,7 @@ I'm the developer behind **[Moonrise](https://moonrisecs.com)**, a ranked CS2 co
 | --- | --- |
 | **Website** | Next.js and Tailwind: matchmaking page, leaderboard, accounts, skins, admin panel, billing with Stripe |
 | **Moonrise Anticheat** | A small Windows tray program in Tauri and Rust that checks the PC before you can queue |
-| **Game server plugins** | C# plugins for CounterStrikeSharp: scoreboard badges, demo recording, leave penalties, live suspicion checks |
+| **Game server plugins** | C# plugins, scoreboard badges, demo recording, leave penalties, live suspicion checks |
 | **Discord bot** | discord.js: panels, tickets, giveaways, role sync, moderation and setup of the whole server |
 | **Backend** | Supabase for data and sign-in, Vercel for hosting, Stripe for Premium |
 
