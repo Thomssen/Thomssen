@@ -31,9 +31,12 @@ I'm the developer behind **[Moonrise](https://moonrisecs.com)**, a ranked CS2 co
 
 ### What I'm working on now
 
-- A **creator program** with free Premium, a code for viewers, and stream overlays for OBS
-- **Name tags, StatTrak and charms** on weapons for Premium members
+### What I'm working on now
+
 - More servers across Europe and the world
+- A surf server in Germany with 32 players, its own timer and a leaderboard for best time, top speed and an overall rank
+- A Players page and public profiles with Elo, matches and surf records
+- Making the free anticheat better and easier to trust 
 
 <p>
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white">
