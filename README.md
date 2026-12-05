@@ -1,7 +1,3 @@
-<p align="center">
-  <a href="https://moonrisecs.com"><img src="banner.png" alt="Moonrise: Ranked CS2, your way." width="100%"></a>
-</p>
-
 # Hi, I'm Thomsen
 
 I'm the developer behind **[Moonrise](https://moonrisecs.com)**, a ranked CS2 community where you can queue for matches from 1v1 to 5v5, climb one Elo, change your skins and play with a free anticheat. I care about quality in everything I build.
